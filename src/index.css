@@ -229,3 +229,47 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Print Styles for Single-Page Output */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.35in 0.4in;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    min-height: auto !important;
+    height: auto !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Hide app navigation chrome, header, footers, command palette, back buttons */
+  nav,
+  footer,
+  header,
+  .no-print,
+  [data-no-print="true"],
+  button {
+    display: none !important;
+  }
+
+  /* Target resume container for full page occupation */
+  .resume-single-page-root {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .avoid-break {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}
