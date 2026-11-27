@@ -8,8 +8,7 @@ import {
   MapPin,
   ExternalLink,
   Award,
-  CheckCircle2,
-  Printer
+  CheckCircle2
 } from 'lucide-react';
 import { useState } from 'react';
 import { useData } from '../../context/DataContext';
@@ -68,10 +67,6 @@ export const ResumePage: React.FC = () => {
     }
   };
 
-  const handlePrint = () => {
-    window.print();
-  };
-
   return (
     <div className="resume-single-page-root max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 sm:space-y-8 font-sans pb-16 print:p-0 print:m-0 print:max-w-none print:pb-0">
       {/* Top Left Back Navigation (Hidden during print) */}
@@ -97,17 +92,6 @@ export const ResumePage: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
-            <Button
-              size="sm"
-              variant="outline"
-              onClick={handlePrint}
-              icon={<Printer className="w-3.5 h-3.5" />}
-              aria-label="Print single page resume"
-              className="no-print"
-            >
-              Print
-            </Button>
-
             <Button
               size="sm"
               variant="outline"
