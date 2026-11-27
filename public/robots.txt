@@ -1,4 +1,4 @@
-# Robots.txt for Ansh Sahu Portfolio (https://sahuansh-portfolio-2026.vercel.app/)
+# Robots.txt for Ansh Portfolio (https://sahuansh-portfolio-2026.vercel.app/)
 
 User-agent: *
 Allow: /

@@ -81,7 +81,7 @@ export const AboutPage: React.FC = () => {
           headingTag="h1"
           badge="About Me"
           badgeVariant="brand"
-          title="Ansh Sahu | Frontend Developer with"
+          title="Ansh | Frontend Developer with"
           highlightText="AI/ML Foundations"
           description="A deeper look into my background as a Frontend Developer, academic studies at Sanskriti University, core focus areas, and technical philosophy."
         />
@@ -98,7 +98,7 @@ export const AboutPage: React.FC = () => {
                   <div className="w-24 h-24 xs:w-28 xs:h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-2 border-[#CCD5AE] bg-[#FAEDCD] shadow-sm">
                     <img
                       src="/ansh-profile.jpg?v=2"
-                      alt="Ansh Sahu - Frontend Developer Portfolio"
+                      alt="Ansh - Frontend Developer Portfolio"
                       loading="lazy"
                       decoding="async"
                       className="w-full h-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-[1.03]"

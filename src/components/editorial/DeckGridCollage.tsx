@@ -24,7 +24,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-full h-full rounded-xl overflow-hidden border-[2px] border-[#263342] bg-[#0B0F14]">
                 <img
                   src="/ansh-profile.jpg?v=2"
-                  alt="Ansh Sahu - Frontend Developer Profile"
+                  alt="Ansh - Frontend Developer Profile"
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -57,7 +57,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 Frontend Developer • ansh.developer
               </span>
               <span className="font-serif italic text-[#F8FAFC] font-medium shrink-0">
-                By Ansh Sahu
+                By Ansh
               </span>
             </div>
           </div>
@@ -77,7 +77,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 <div className="w-full aspect-square rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
                     src="/ansh-profile.jpg?v=2"
-                    alt="About Ansh Sahu - Frontend Developer Portfolio"
+                    alt="About Ansh - Frontend Developer Portfolio"
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -98,7 +98,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 </p>
               </div>
               <div className="flex justify-end pt-1 border-t border-[#263342] text-[10px] font-serif italic text-[#F8FAFC]">
-                By Ansh Sahu
+                By Ansh
               </div>
             </div>
           </div>
@@ -137,7 +137,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 </p>
               </div>
               <div className="flex justify-end pt-1 border-t border-[#263342] text-[10px] font-serif italic text-[#F8FAFC]">
-                By Ansh Sahu
+                By Ansh
               </div>
             </div>
           </div>
@@ -177,7 +177,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 </div>
               </div>
               <div className="flex justify-end pt-1 border-t border-[#263342] text-[10px] font-serif italic text-[#F8FAFC]">
-                By Ansh Sahu
+                By Ansh
               </div>
             </div>
           </div>
@@ -215,7 +215,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 </p>
               </div>
               <div className="flex justify-end pt-1 border-t border-[#263342] text-[10px] font-serif italic text-[#F8FAFC]">
-                By Ansh Sahu
+                By Ansh
               </div>
             </div>
           </div>
@@ -232,7 +232,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 <div className="w-full aspect-[4/3] rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
                     src="/ai-driver-awareness.png"
-                    alt="AI Driver Awareness System - Computer Vision Project by Ansh Sahu"
+                    alt="AI Driver Awareness System - Computer Vision Project by Ansh"
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -253,7 +253,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 </p>
               </div>
               <div className="flex justify-end pt-1 border-t border-[#263342] text-[10px] font-serif italic text-[#F8FAFC]">
-                By Ansh Sahu
+                By Ansh
               </div>
             </div>
           </div>
@@ -270,7 +270,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 <div className="w-full aspect-[4/3] rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
                     src="/collaborate.png"
-                    alt="Collaborate with Ansh Sahu - Frontend Developer"
+                    alt="Collaborate with Ansh - Frontend Developer"
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -291,7 +291,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 </p>
               </div>
               <div className="flex justify-end pt-1 border-t border-[#263342] text-[10px] font-serif italic text-[#F8FAFC]">
-                By Ansh Sahu
+                By Ansh
               </div>
             </div>
           </div>
@@ -308,7 +308,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 <div className="w-full aspect-square rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
                     src="/ansh-profile.jpg?v=2"
-                    alt="Ansh Sahu Portfolio Closing Deck"
+                    alt="Ansh Portfolio Closing Deck"
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
@@ -329,7 +329,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
                 </h4>
               </div>
               <div className="flex justify-end pt-1 border-t border-[#263342] text-[10px] font-serif italic text-[#F8FAFC]">
-                By Ansh Sahu
+                By Ansh
               </div>
             </div>
           </div>

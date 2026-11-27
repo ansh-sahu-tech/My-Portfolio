@@ -44,9 +44,9 @@ export const CertificatesPage: React.FC = () => {
           headingTag="h1"
           badge="Credentials"
           badgeVariant="brand"
-          title="Ansh Sahu | Technical"
+          title="Ansh | Technical"
           highlightText="Certificates &amp; Accreditations"
-          description="Verified course credentials, AI/ML accreditations, and software engineering certificates completed by Ansh Sahu (ansh.developer)."
+          description="Verified course credentials, AI/ML accreditations, and software engineering certificates completed by Ansh (ansh.developer)."
         />
       </ScrollReveal>
 

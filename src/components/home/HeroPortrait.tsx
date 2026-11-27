@@ -117,7 +117,7 @@ export const HeroPortrait: React.FC = () => {
             {/* Cutout Image - Natural, crisp, professional enhancement on hover */}
             <img
               src="/ansh-cutout.png?v=2"
-              alt="Ansh Sahu - Frontend Developer"
+              alt="Ansh - Frontend Developer"
               className="w-full h-full object-contain object-bottom transition-all duration-300"
               style={{
                 filter: isHovered

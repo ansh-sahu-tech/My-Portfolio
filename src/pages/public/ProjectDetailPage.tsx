@@ -25,12 +25,12 @@ export const ProjectDetailPage: React.FC = () => {
 
   useEffect(() => {
     if (project) {
-      const pageTitle = `${project.title} | Ansh Sahu — Frontend Developer`;
+      const pageTitle = `${project.title} | Ansh — Frontend Developer`;
       document.title = pageTitle;
 
       const descTag = document.querySelector('meta[name="description"]');
       if (descTag) {
-        descTag.setAttribute('content', `${project.title} — ${project.description.slice(0, 140)}... Built by Ansh Sahu.`);
+        descTag.setAttribute('content', `${project.title} — ${project.description.slice(0, 140)}... Built by Ansh.`);
       }
 
       const ogTitleTag = document.querySelector('meta[property="og:title"]');
@@ -142,7 +142,7 @@ export const ProjectDetailPage: React.FC = () => {
         <div className="group/hero relative rounded-xl overflow-hidden border border-[#CCD5AE] aspect-video w-full shadow-sm bg-[#FAEDCD]/30">
           <img
             src={project.imageUrl}
-            alt={`${project.title} - ${project.category} Project Showcase by Ansh Sahu`}
+            alt={`${project.title} - ${project.category} Project Showcase by Ansh`}
             loading="eager"
             decoding="async"
             onError={(e) => {

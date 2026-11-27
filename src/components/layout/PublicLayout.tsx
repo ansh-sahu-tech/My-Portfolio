@@ -9,40 +9,40 @@ const BASE_CANONICAL = 'https://sahuansh-portfolio-2026.vercel.app';
 
 const routeMeta: Record<string, { title: string; desc: string }> = {
   '/': {
-    title: 'Ansh Sahu | Frontend Developer Portfolio',
-    desc: 'Official portfolio of Ansh Sahu — Frontend Developer specializing in React, Next.js, and JavaScript. B.Tech CSE AI&ML at Sanskriti University (2023–2027), based in Gonda, Uttar Pradesh near Ayodhya.'
+    title: 'Ansh | Frontend Developer Portfolio',
+    desc: 'Official portfolio of Ansh — Frontend Developer specializing in React, Next.js, and JavaScript. B.Tech CSE AI&ML at Sanskriti University (2023–2027), based in Gonda, Uttar Pradesh near Ayodhya.'
   },
   '/about': {
-    title: 'About Ansh Sahu | Frontend Developer & React Developer',
-    desc: 'Learn more about Ansh Sahu, Frontend Developer studying B.Tech CSE (AI & ML) at Sanskriti University. Discover core engineering philosophy, UI design, and technical skills.'
+    title: 'About Ansh | Frontend Developer & React Developer',
+    desc: 'Learn more about Ansh, Frontend Developer studying B.Tech CSE (AI & ML) at Sanskriti University. Discover core engineering philosophy, UI design, and technical skills.'
   },
   '/skills': {
-    title: 'Skills & Tech Stack | Ansh Sahu — Frontend Developer',
-    desc: 'Explore technical skills of Frontend Developer Ansh Sahu: React, Next.js, JavaScript, TypeScript, Tailwind CSS, Responsive Web Design, Python, and AI/ML foundations.'
+    title: 'Skills & Tech Stack | Ansh — Frontend Developer',
+    desc: 'Explore technical skills of Frontend Developer Ansh: React, Next.js, JavaScript, TypeScript, Tailwind CSS, Responsive Web Design, Python, and AI/ML foundations.'
   },
   '/projects': {
-    title: 'Projects & Engineering Work | Ansh Sahu — Frontend Developer',
-    desc: 'Explore frontend engineering and web development projects built by Ansh Sahu, including Geo Build Mart, AI Driver Awareness System, Sanskar Katha, and responsive web apps.'
+    title: 'Projects & Engineering Work | Ansh — Frontend Developer',
+    desc: 'Explore frontend engineering and web development projects built by Ansh, including Geo Build Mart, AI Driver Awareness System, Sanskar Katha, and responsive web apps.'
   },
   '/experience': {
-    title: 'Experience & Milestones | Ansh Sahu — Frontend Developer',
-    desc: 'Professional journey, engineering milestones, and development track record of Frontend Developer Ansh Sahu.'
+    title: 'Experience & Milestones | Ansh — Frontend Developer',
+    desc: 'Professional journey, engineering milestones, and development track record of Frontend Developer Ansh.'
   },
   '/certificates': {
-    title: 'Certificates & Credentials | Ansh Sahu — Frontend Developer',
-    desc: 'Verified technical certifications and credentials of Ansh Sahu in Frontend Development, React, and AI/ML foundations.'
+    title: 'Certificates & Credentials | Ansh — Frontend Developer',
+    desc: 'Verified technical certifications and credentials of Ansh in Frontend Development, React, and AI/ML foundations.'
   },
   '/education': {
-    title: 'Education & Academics | Ansh Sahu — Sanskriti University',
-    desc: 'Academic education of Ansh Sahu: B.Tech Computer Science & Engineering (AI & ML) at Sanskriti University (2023–2027).'
+    title: 'Education & Academics | Ansh — Sanskriti University',
+    desc: 'Academic education of Ansh: B.Tech Computer Science & Engineering (AI & ML) at Sanskriti University (2023–2027).'
   },
   '/resume': {
-    title: 'Resume & CV | Ansh Sahu — Frontend Developer Portfolio',
-    desc: 'Official resume and curriculum vitae of Ansh Sahu — Frontend Developer specializing in React, Next.js, and JavaScript.'
+    title: 'Resume & CV | Ansh — Frontend Developer Portfolio',
+    desc: 'Official resume and curriculum vitae of Ansh — Frontend Developer specializing in React, Next.js, and JavaScript.'
   },
   '/contact': {
-    title: 'Contact Ansh Sahu | Frontend Developer Portfolio',
-    desc: 'Get in touch with Ansh Sahu (Frontend Developer, Gonda / near Ayodhya, Uttar Pradesh) for frontend development opportunities, internships, and web projects.'
+    title: 'Contact Ansh | Frontend Developer Portfolio',
+    desc: 'Get in touch with Ansh (Frontend Developer, Gonda / near Ayodhya, Uttar Pradesh) for frontend development opportunities, internships, and web projects.'
   },
 };
 
@@ -60,9 +60,9 @@ export const PublicLayout: React.FC = () => {
     const currentMeta = routeMeta[location.pathname] || {
       title: isProjectDetail 
         ? document.title 
-        : '404: Page Not Found | Ansh Sahu',
+        : '404: Page Not Found | Ansh',
       desc: isProjectDetail 
-        ? 'Project overview and details by Frontend Developer Ansh Sahu.' 
+        ? 'Project overview and details by Frontend Developer Ansh.' 
         : 'The page you requested could not be found.'
     };
 

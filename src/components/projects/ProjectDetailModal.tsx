@@ -49,7 +49,7 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
         <div className="relative rounded-2xl overflow-hidden border-2 border-[#CCD5AE] aspect-video w-full bg-[#FAEDCD] shadow-inner">
           <img
             src={project.imageUrl}
-            alt={`${project.title} - ${project.category} Project Overview by Ansh Sahu`}
+            alt={`${project.title} - ${project.category} Project Overview by Ansh`}
             loading="lazy"
             decoding="async"
             onError={(e) => {

@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
           <div className="text-center md:text-left space-y-1">
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2">
               <span className="font-bold text-[#FEFAE0] text-lg tracking-tight">
-                Ansh Sahu
+                Ansh
               </span>
               <span className="text-[#CCD5AE]/40">•</span>
               <span className="text-sm font-semibold text-[#D4A373]">
@@ -114,7 +114,7 @@ export const Footer: React.FC = () => {
 
         {/* Minimal Copyright */}
         <div className="mt-8 pt-5 border-t border-[#CCD5AE]/15 flex flex-col sm:flex-row items-center justify-between text-xs text-[#E9EDC9]/70 text-center sm:text-left gap-2">
-          <p>© {new Date().getFullYear()} Ansh Sahu. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Ansh. All rights reserved.</p>
           <p className="font-medium text-[#FAEDCD] text-xs">
             Designed &amp; Built with React, TypeScript &amp; Tailwind CSS
           </p>

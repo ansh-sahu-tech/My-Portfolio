@@ -6,7 +6,7 @@ interface DeckCardFooterProps {
 }
 
 export const DeckCardFooter: React.FC<DeckCardFooterProps> = ({
-  authorName = 'By Ansh Sahu',
+  authorName = 'By Ansh',
   className = ''
 }) => {
   return (

@@ -65,9 +65,9 @@ export const ProjectsPage: React.FC = () => {
           headingTag="h1"
           badge="Selected Projects"
           badgeVariant="brand"
-          title="Ansh Sahu | Frontend &amp; Web"
+          title="Ansh | Frontend &amp; Web"
           highlightText="Projects &amp; Systems"
-          description="Explore high-impact projects spanning responsive web platforms, React &amp; Next.js applications, computer vision pipelines, and machine learning models built by Ansh Sahu (Frontend Developer)."
+          description="Explore high-impact projects spanning responsive web platforms, React &amp; Next.js applications, computer vision pipelines, and machine learning models built by Ansh (Frontend Developer)."
         />
       </ScrollReveal>
 

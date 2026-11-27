@@ -6,7 +6,7 @@ import { GlassCard } from '../components/common/GlassCard';
 
 export const NotFoundPage: React.FC = () => {
   useEffect(() => {
-    document.title = '404: Page Not Found | Ansh Sahu — Frontend Developer';
+    document.title = '404: Page Not Found | Ansh — Frontend Developer';
     const metaRobots = document.querySelector('meta[name="robots"]');
     if (metaRobots) {
       metaRobots.setAttribute('content', 'noindex, nofollow');

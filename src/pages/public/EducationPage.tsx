@@ -45,9 +45,9 @@ export const EducationPage: React.FC = () => {
           headingTag="h1"
           badge="Academics"
           badgeVariant="brand"
-          title="Ansh Sahu | Education &amp;"
+          title="Ansh | Education &amp;"
           highlightText="University Foundation"
-          description="Formal undergraduate Computer Science &amp; Engineering (AI &amp; ML) education at Sanskriti University (2023–2027) undertaken by Ansh Sahu (ansh.developer)."
+          description="Formal undergraduate Computer Science &amp; Engineering (AI &amp; ML) education at Sanskriti University (2023–2027) undertaken by Ansh (ansh.developer)."
         />
       </ScrollReveal>
 

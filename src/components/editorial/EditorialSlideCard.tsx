@@ -35,7 +35,7 @@ export const EditorialSlideCard: React.FC<EditorialSlideCardProps> = ({
   activeSection,
   children,
   className = '',
-  signature = 'By Ansh Sahu',
+  signature = 'By Ansh',
   onBack,
   frameShape = 'architectural',
   aspectClass = 'aspect-[4/3]',

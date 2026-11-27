@@ -29,11 +29,11 @@ async function generateResume() {
           right: 36
         },
         info: {
-          Title: 'Ansh Sahu - Frontend Developer Resume',
-          Author: 'Ansh Sahu',
+          Title: 'Ansh - Frontend Developer Resume',
+          Author: 'Ansh',
           Subject: 'Frontend Developer Resume (ATS Friendly - Single Page)',
-          Keywords: 'Ansh Sahu, Frontend Developer, React Developer, Next.js, JavaScript, TypeScript, Python, Machine Learning, Computer Vision, Sanskriti University',
-          Creator: 'Ansh Sahu Portfolio',
+          Keywords: 'Ansh, Frontend Developer, React Developer, Next.js, JavaScript, TypeScript, Python, Machine Learning, Computer Vision, Sanskriti University',
+          Creator: 'Ansh Portfolio',
           Producer: 'PDFKit'
         }
       });
@@ -99,7 +99,7 @@ async function generateResume() {
         .font('Helvetica-Bold')
         .fontSize(22)
         .fillColor(primaryColor)
-        .text('ANSH SAHU', leftX, 27, { align: 'center', characterSpacing: 1.4 });
+        .text('ANSH', leftX, 27, { align: 'center', characterSpacing: 1.4 });
 
       doc.y = doc.y + 1.8;
 

@@ -29,9 +29,9 @@ export const ExperiencePage: React.FC = () => {
           headingTag="h1"
           badge="Timeline"
           badgeVariant="brand"
-          title="Ansh Sahu | Experience &amp;"
+          title="Ansh | Experience &amp;"
           highlightText="Engineering Milestones"
-          description="A clear and transparent record of software engineering projects, computer science studies at Sanskriti University, and technical milestones by Ansh Sahu (ansh.developer)."
+          description="A clear and transparent record of software engineering projects, computer science studies at Sanskriti University, and technical milestones by Ansh (ansh.developer)."
         />
       </ScrollReveal>
 

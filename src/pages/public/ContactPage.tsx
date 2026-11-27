@@ -152,8 +152,8 @@ export const ContactPage: React.FC = () => {
           badge="Contact"
           badgeVariant="brand"
           title="Connect with"
-          highlightText="Ansh Sahu"
-          description="Have a question about a frontend development project, internship opportunity, or developer collaboration? Reach out to Ansh Sahu (Frontend Developer) directly."
+          highlightText="Ansh"
+          description="Have a question about a frontend development project, internship opportunity, or developer collaboration? Reach out to Ansh (Frontend Developer) directly."
         />
       </ScrollReveal>
 

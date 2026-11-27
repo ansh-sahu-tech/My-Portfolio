@@ -67,7 +67,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
             </div>
             <div className="flex flex-col">
               <span className="font-bold text-[#24211D] text-sm sm:text-base tracking-tight leading-tight group-hover:text-[#D4A373] transition-colors duration-200">
-                Ansh Sahu
+                Ansh
               </span>
               <span className="text-[10px] sm:text-[11px] font-semibold text-[#D4A373] leading-tight hidden xs:block">
                 Frontend Developer

@@ -304,7 +304,7 @@ export const HomePage: React.FC = () => {
                   Hi, I&apos;m
                 </p>
                 <h1 className="text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#24211D] leading-[1.08]">
-                  Ansh <span className="text-[#D4A373]">Sahu</span>
+                  Ansh
                 </h1>
               </div>
 

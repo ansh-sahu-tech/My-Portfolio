@@ -31,7 +31,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, onOpenDetails
       <div className="relative aspect-video w-full overflow-hidden bg-[#FAEDCD] border-b-2 border-[#CCD5AE]">
         <img
           src={project.imageUrl}
-          alt={`${project.title} - ${project.category} Project by Ansh Sahu`}
+          alt={`${project.title} - ${project.category} Project by Ansh`}
           loading="lazy"
           decoding="async"
           onError={(e) => {

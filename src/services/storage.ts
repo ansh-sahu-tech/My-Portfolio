@@ -190,7 +190,7 @@ export const storageService = {
         parsed.email = defaultSettings.email;
         modified = true;
       }
-      if (!parsed.name || parsed.name === 'Ansh') {
+      if (!parsed.name || parsed.name === 'Ansh Sahu') {
         parsed.name = defaultSettings.name;
         modified = true;
       }
@@ -198,8 +198,12 @@ export const storageService = {
         parsed.role = defaultSettings.role;
         modified = true;
       }
-      if (!parsed.brand || parsed.brand === 'Ansh') {
+      if (!parsed.brand || parsed.brand === 'Ansh Sahu') {
         parsed.brand = defaultSettings.brand;
+        modified = true;
+      }
+      if (parsed.aboutDescription && parsed.aboutDescription.includes('Ansh Sahu')) {
+        parsed.aboutDescription = parsed.aboutDescription.replace(/Ansh Sahu/g, 'Ansh');
         modified = true;
       }
       if (!parsed.positioning || parsed.positioning.includes('Software Engineer')) {

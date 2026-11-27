@@ -95,7 +95,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({ isOpen, onClose 
     },
     {
       id: 'github',
-      name: 'Open GitHub Profile (@ansh-sahu-tech)',
+      name: 'Open GitHub Profile',
       category: 'External',
       icon: <GithubIcon size={16} className="text-[#575249]" />,
       perform: () => {

@@ -40,7 +40,7 @@ export const ResumePage: React.FC = () => {
 
       const link = document.createElement('a');
       link.href = blobUrl;
-      link.download = 'Ansh_Sahu_Resume.pdf';
+      link.download = 'Ansh_Resume.pdf';
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -57,7 +57,7 @@ export const ResumePage: React.FC = () => {
       // 2. Resilient fallback: direct programmatic anchor click
       const link = document.createElement('a');
       link.href = resumeUrl;
-      link.download = 'Ansh_Sahu_Resume.pdf';
+      link.download = 'Ansh_Resume.pdf';
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
       document.body.appendChild(link);
@@ -89,7 +89,7 @@ export const ResumePage: React.FC = () => {
               Curriculum Vitae
             </Badge>
             <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#24211D] tracking-tight">
-              Ansh Sahu — Frontend Developer Resume
+              Ansh — Frontend Developer Resume
             </h1>
             <p className="text-xs text-[#575249] mt-1">
               Frontend Developer (ansh.developer) • React &amp; Next.js • Sanskriti University (2023–2027)
@@ -115,7 +115,7 @@ export const ResumePage: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               icon={<ExternalLink className="w-3.5 h-3.5" />}
-              aria-label="View Ansh Sahu Resume PDF in new tab"
+              aria-label="View Ansh Resume PDF in new tab"
             >
               View PDF
             </Button>
@@ -132,7 +132,7 @@ export const ResumePage: React.FC = () => {
                   <FileDown className="w-3.5 h-3.5" />
                 )
               }
-              aria-label="Download Ansh Sahu Resume PDF"
+              aria-label="Download Ansh Resume PDF"
             >
               {downloadStatus === 'downloading'
                 ? 'Downloading...'

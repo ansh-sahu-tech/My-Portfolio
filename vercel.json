@@ -60,7 +60,7 @@
         },
         {
           "key": "Content-Disposition",
-          "value": "inline; filename=\"Ansh_Sahu_Resume.pdf\""
+          "value": "inline; filename=\"Ansh_Resume.pdf\""
         },
         {
           "key": "Access-Control-Allow-Origin",
