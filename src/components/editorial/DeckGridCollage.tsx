@@ -23,7 +23,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
             <div className="relative z-10 w-24 xs:w-28 sm:w-36 aspect-square p-1 sm:p-1.5 rounded-2xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
               <div className="w-full h-full rounded-xl overflow-hidden border-[2px] border-[#263342] bg-[#0B0F14]">
                 <img
-                  src="/ansh-profile.jpg?v=2"
+                  src="/ansh-profile.webp"
                   alt="Ansh - Frontend Developer Profile"
                   loading="lazy"
                   decoding="async"
@@ -76,7 +76,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-20 sm:w-24 p-1 rounded-xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
                 <div className="w-full aspect-square rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
-                    src="/ansh-profile.jpg?v=2"
+                    src="/ansh-profile.webp"
                     alt="About Ansh - Frontend Developer Portfolio"
                     loading="lazy"
                     decoding="async"
@@ -115,7 +115,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-20 sm:w-24 p-1 rounded-xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
                 <div className="w-full aspect-[4/3] rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
-                    src="/sanskriti-university.png"
+                    src="/sanskriti-university.webp"
                     alt="Sanskriti University Campus - B.Tech CSE AI&ML"
                     loading="lazy"
                     decoding="async"
@@ -153,7 +153,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-20 sm:w-24 p-1 rounded-xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
                 <div className="w-full aspect-[4/3] rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
-                    src="/skills.png"
+                    src="/skills.webp"
                     alt="Technical Skills - Frontend & AI ML Development"
                     loading="lazy"
                     decoding="async"
@@ -193,7 +193,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-20 sm:w-24 p-1 rounded-xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
                 <div className="w-full aspect-[4/3] rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
-                    src="/experience.png"
+                    src="/experience.webp"
                     alt="Frontend & Engineering Experience"
                     loading="lazy"
                     decoding="async"
@@ -231,7 +231,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-20 sm:w-24 p-1 rounded-xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
                 <div className="w-full aspect-[4/3] rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
-                    src="/ai-driver-awareness.png"
+                    src="/ai-driver-awareness.webp"
                     alt="AI Driver Awareness System - Computer Vision Project by Ansh"
                     loading="lazy"
                     decoding="async"
@@ -269,7 +269,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-20 sm:w-24 p-1 rounded-xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
                 <div className="w-full aspect-[4/3] rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
-                    src="/collaborate.png"
+                    src="/collaborate.webp"
                     alt="Collaborate with Ansh - Frontend Developer"
                     loading="lazy"
                     decoding="async"
@@ -307,7 +307,7 @@ export const DeckGridCollage: React.FC<DeckGridCollageProps> = ({ onSelectCard }
               <div className="w-20 sm:w-24 p-1 rounded-xl border border-[#263342] bg-[#1A2430]/60 shadow-xs">
                 <div className="w-full aspect-square rounded-lg overflow-hidden border-[1.5px] border-[#263342] bg-[#0B0F14]">
                   <img
-                    src="/ansh-profile.jpg?v=2"
+                    src="/ansh-profile.webp"
                     alt="Ansh Portfolio Closing Deck"
                     loading="lazy"
                     decoding="async"

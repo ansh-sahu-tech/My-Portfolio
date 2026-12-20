@@ -107,7 +107,7 @@ export const EducationPage: React.FC = () => {
           >
             <div className="w-full aspect-[738/294] max-h-[340px] rounded-xl overflow-hidden relative shadow-inner bg-[#E9EDC9]">
               <img
-                src="/sanskriti-university.png"
+                src="/sanskriti-university.webp"
                 alt="Sanskriti University Main Campus Facade, Mathura"
                 loading="lazy"
                 className="w-full h-full object-cover object-center filter contrast-[1.03] brightness-[1.01] transition-transform duration-700 ease-out group-hover:scale-[1.03]"

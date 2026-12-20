@@ -11,6 +11,7 @@ import {
   BarChart3 
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
+import { getProjectFallbackImage } from '../../data/initialProjects';
 import { Button } from '../../components/common/Button';
 import { Badge } from '../../components/common/Badge';
 import { BackButton } from '../../components/common/BackButton';
@@ -147,14 +148,9 @@ export const ProjectDetailPage: React.FC = () => {
             decoding="async"
             onError={(e) => {
               const target = e.currentTarget;
-              if (project.id === 'proj-1' || project.slug === 'ai-driver-awareness-system') {
-                target.src = '/ai-driver-awareness.png';
-              } else if (project.id === 'proj-2' || project.slug === 'sacha-sauda') {
-                target.src = '/sacha-sauda.png';
-              } else if (project.id === 'proj-3' || project.slug === 'sanskar-katha' || project.slug === 'student-performance-prediction') {
-                target.src = '/sanskar-katha.jpg';
-              } else if (project.id === 'proj-4' || project.slug === 'swagatam-vijay-bakers') {
-                target.src = '/bakery-project.png';
+              const fallback = getProjectFallbackImage(project);
+              if (fallback && !target.src.endsWith(fallback)) {
+                target.src = fallback;
               }
             }}
             className={`w-full h-full object-cover ${

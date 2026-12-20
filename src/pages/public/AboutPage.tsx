@@ -97,7 +97,7 @@ export const AboutPage: React.FC = () => {
                 <div className="relative shrink-0">
                   <div className="w-24 h-24 xs:w-28 xs:h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border-2 border-[#CCD5AE] bg-[#FAEDCD] shadow-sm">
                     <img
-                      src="/ansh-profile.jpg?v=2"
+                      src="/ansh-profile.webp"
                       alt="Ansh - Frontend Developer Portfolio"
                       loading="lazy"
                       decoding="async"

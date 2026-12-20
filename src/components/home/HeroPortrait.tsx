@@ -116,7 +116,7 @@ export const HeroPortrait: React.FC = () => {
           >
             {/* Cutout Image - Natural, crisp, professional enhancement on hover */}
             <img
-              src="/ansh-cutout.png?v=2"
+              src="/ansh-cutout.webp"
               alt="Ansh - Frontend Developer"
               className="w-full h-full object-contain object-bottom transition-all duration-300"
               style={{
@@ -133,8 +133,8 @@ export const HeroPortrait: React.FC = () => {
                 opacity: isHovered ? 0.45 : 0,
                 background: `radial-gradient(circle 260px at ${cursorPos.x}% ${cursorPos.y}%, ${currentLight.primary} 0%, ${currentLight.secondary} 50%, transparent 80%)`,
                 mixBlendMode: 'soft-light',
-                maskImage: 'url(/ansh-cutout.png?v=2)',
-                WebkitMaskImage: 'url(/ansh-cutout.png?v=2)',
+                maskImage: 'url(/ansh-cutout.webp)',
+                WebkitMaskImage: 'url(/ansh-cutout.webp)',
                 maskSize: 'contain',
                 WebkitMaskSize: 'contain',
                 maskRepeat: 'no-repeat',
@@ -151,8 +151,8 @@ export const HeroPortrait: React.FC = () => {
                 opacity: isHovered ? 0.22 : 0,
                 background: `radial-gradient(circle 180px at ${cursorPos.x}% ${cursorPos.y}%, ${currentLight.highlight} 0%, transparent 75%)`,
                 mixBlendMode: 'overlay',
-                maskImage: 'url(/ansh-cutout.png?v=2)',
-                WebkitMaskImage: 'url(/ansh-cutout.png?v=2)',
+                maskImage: 'url(/ansh-cutout.webp)',
+                WebkitMaskImage: 'url(/ansh-cutout.webp)',
                 maskSize: 'contain',
                 WebkitMaskSize: 'contain',
                 maskRepeat: 'no-repeat',

@@ -1,5 +1,27 @@
 import type { Project } from '../types';
 
+export const getProjectFallbackImage = (
+  project: Pick<Project, 'id' | 'slug'>,
+): string | undefined => {
+  if (project.id === 'proj-1' || project.slug === 'ai-driver-awareness-system') {
+    return '/ai-driver-awareness.webp';
+  }
+  if (project.id === 'proj-2' || project.slug === 'sacha-sauda') {
+    return '/sacha-sauda.webp';
+  }
+  if (
+    project.id === 'proj-3' ||
+    project.slug === 'sanskar-katha' ||
+    project.slug === 'student-performance-prediction'
+  ) {
+    return '/sanskar-katha.webp';
+  }
+  if (project.id === 'proj-4' || project.slug === 'swagatam-vijay-bakers') {
+    return '/bakery-project.webp';
+  }
+  return undefined;
+};
+
 export const initialProjects: Project[] = [
   {
     id: 'proj-1',
@@ -27,7 +49,7 @@ export const initialProjects: Project[] = [
     results: 'Delivered reliable real-time detection with minimal false alarms under varying cabin lighting conditions.',
     githubUrl: 'https://github.com/ansh-sahu-tech/AI-Driver-Safety-Awareness-System',
     liveUrl: 'https://github.com/ansh-sahu-tech/AI-Driver-Safety-Awareness-System',
-    imageUrl: '/ai-driver-awareness.png',
+    imageUrl: '/ai-driver-awareness.webp',
     featured: true,
     published: true,
     createdAt: '2025-01-15T10:00:00.000Z',
@@ -75,7 +97,7 @@ export const initialProjects: Project[] = [
     results: 'Delivered a modern, high-performance marketplace enabling seamless product discovery and instant enquiries for home and construction requirements.',
     githubUrl: 'https://github.com/ansh-sahu-tech',
     liveUrl: 'https://sacha-sauda-five.vercel.app/',
-    imageUrl: '/sacha-sauda.png',
+    imageUrl: '/sacha-sauda.webp',
     featured: true,
     published: true,
     createdAt: '2024-12-10T09:00:00.000Z',
@@ -123,7 +145,7 @@ export const initialProjects: Project[] = [
     results: 'Delivered an immersive, high-performance web experience serving readers with timeless cultural stories and filial reverence.',
     githubUrl: 'https://github.com/ansh-sahu-tech',
     liveUrl: 'https://sanskar-katha.vercel.app/',
-    imageUrl: '/sanskar-katha.jpg',
+    imageUrl: '/sanskar-katha.webp',
     featured: true,
     published: true,
     createdAt: '2025-02-01T10:00:00.000Z',
@@ -170,7 +192,7 @@ export const initialProjects: Project[] = [
     results: 'Delivered a production web application with fast load times and positive client feedback.',
     githubUrl: 'https://github.com/ansh-sahu-tech',
     liveUrl: 'https://bakery-taupe-six.vercel.app/',
-    imageUrl: '/bakery-project.png',
+    imageUrl: '/bakery-project.webp',
     featured: true,
     published: true,
     createdAt: '2024-08-01T12:00:00.000Z',

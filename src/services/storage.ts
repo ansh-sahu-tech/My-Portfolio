@@ -16,6 +16,26 @@ const STORAGE_KEYS = {
   AUTH: 'ansh_dev_auth_v2',
 };
 
+const LOCAL_WEBP_IMAGE_MAP: Record<string, string> = {
+  '/ai-driver-awareness.png': '/ai-driver-awareness.webp',
+  '/sacha-sauda.png': '/sacha-sauda.webp',
+  '/sanskar-katha.jpg': '/sanskar-katha.webp',
+  '/bakery-project.png': '/bakery-project.webp',
+  '/student-performance-prediction.png': '/student-performance-prediction.webp',
+  '/sanskriti-university.png': '/sanskriti-university.webp',
+  '/ansh-profile.jpg': '/ansh-profile.webp',
+  '/ansh-cutout.png': '/ansh-cutout.webp',
+  '/skills.png': '/skills.webp',
+  '/experience.png': '/experience.webp',
+  '/collaborate.png': '/collaborate.webp',
+};
+
+const normalizeLocalImageUrl = (url?: string): string | undefined => {
+  if (!url) return url;
+  const clean = url.split('?')[0];
+  return LOCAL_WEBP_IMAGE_MAP[clean] || url;
+};
+
 export const storageService = {
   getProjects(): Project[] {
     try {
@@ -28,22 +48,22 @@ export const storageService = {
       return parsed
         .filter((p) => p.id !== 'proj-5' && p.slug !== 'developer-portfolio-2026')
         .map((p) => {
-          let imageUrl = p.imageUrl;
+          let imageUrl = normalizeLocalImageUrl(p.imageUrl);
           let liveUrl = p.liveUrl;
           let githubUrl = p.githubUrl;
 
           if (p.id === 'proj-1' || p.slug === 'ai-driver-awareness-system') {
-            imageUrl = '/ai-driver-awareness.png';
+            imageUrl = '/ai-driver-awareness.webp';
             githubUrl = 'https://github.com/ansh-sahu-tech/AI-Driver-Safety-Awareness-System';
             liveUrl = 'https://github.com/ansh-sahu-tech/AI-Driver-Safety-Awareness-System';
           } else if (p.id === 'proj-2' || p.slug === 'sacha-sauda') {
-            imageUrl = '/sacha-sauda.png';
+            imageUrl = '/sacha-sauda.webp';
             liveUrl = 'https://sacha-sauda-five.vercel.app/';
           } else if (p.id === 'proj-3' || p.slug === 'sanskar-katha' || p.slug === 'student-performance-prediction') {
-            imageUrl = '/sanskar-katha.jpg';
+            imageUrl = '/sanskar-katha.webp';
             liveUrl = 'https://sanskar-katha.vercel.app/';
           } else if (p.id === 'proj-4' || p.slug === 'swagatam-vijay-bakers') {
-            imageUrl = '/bakery-project.png';
+            imageUrl = '/bakery-project.webp';
             liveUrl = 'https://bakery-taupe-six.vercel.app/';
           }
           let title = (p.title || '').replace(/\s*\(\d{4}\)/g, '').trim();
@@ -76,7 +96,7 @@ export const storageService = {
             filterCategory,
             liveUrl: liveUrl || p.liveUrl || initMatch?.liveUrl,
             githubUrl: !githubUrl || githubUrl === 'YOUR_GITHUB_URL' || githubUrl.includes('Anshsahu275-max') ? (initMatch?.githubUrl || 'https://github.com/ansh-sahu-tech') : githubUrl,
-            imageUrl: imageUrl || initMatch?.imageUrl || '/ai-driver-awareness.png',
+            imageUrl: imageUrl || initMatch?.imageUrl || '/ai-driver-awareness.webp',
             imagePosition: p.imagePosition || initMatch?.imagePosition
           };
         });

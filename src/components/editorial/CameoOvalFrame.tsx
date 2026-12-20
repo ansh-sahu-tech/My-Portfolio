@@ -60,7 +60,7 @@ export const CameoOvalFrame: React.FC<CameoOvalFrameProps> = ({
               onError={(e) => {
                 const target = e.currentTarget;
                 if (!target.src.includes('ansh-profile')) {
-                  target.src = '/ai-driver-awareness.png';
+                  target.src = '/ai-driver-awareness.webp';
                 }
               }}
               className={`w-full h-full object-cover ${imageClassName || 'object-center'} filter contrast-[1.02] brightness-[1.01] transition-transform duration-700 ease-out group-hover:scale-105`}

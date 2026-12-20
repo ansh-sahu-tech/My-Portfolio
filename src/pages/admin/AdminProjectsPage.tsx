@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { useData } from '../../context/DataContext';
 import { useToast } from '../../context/ToastContext';
+import { getProjectFallbackImage } from '../../data/initialProjects';
 import type { Project, ProjectCategory } from '../../types';
 import { GlassCard } from '../../components/common/GlassCard';
 import { Button } from '../../components/common/Button';
@@ -39,7 +40,7 @@ export const AdminProjectsPage: React.FC = () => {
     results: '',
     githubUrl: 'https://github.com/ansh-sahu-tech',
     liveUrl: '',
-    imageUrl: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&fm=webp&w=1600&q=90',
     featured: false,
     published: true,
   });
@@ -60,7 +61,7 @@ export const AdminProjectsPage: React.FC = () => {
       results: '',
       githubUrl: 'https://github.com/ansh-sahu-tech',
       liveUrl: '',
-      imageUrl: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1200&q=80',
+      imageUrl: 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&fm=webp&w=1600&q=90',
       featured: false,
       published: true,
     });
@@ -216,14 +217,9 @@ export const AdminProjectsPage: React.FC = () => {
                   alt={project.title}
                   onError={(e) => {
                     const target = e.currentTarget;
-                    if (project.id === 'proj-1' || project.slug === 'ai-driver-awareness-system') {
-                      target.src = '/ai-driver-awareness.png';
-                    } else if (project.id === 'proj-2' || project.slug === 'sacha-sauda') {
-                      target.src = '/sacha-sauda.png';
-                    } else if (project.id === 'proj-3' || project.slug === 'sanskar-katha' || project.slug === 'student-performance-prediction') {
-                      target.src = '/sanskar-katha.jpg';
-                    } else if (project.id === 'proj-4' || project.slug === 'swagatam-vijay-bakers') {
-                      target.src = '/bakery-project.png';
+                    const fallback = getProjectFallbackImage(project);
+                    if (fallback && !target.src.endsWith(fallback)) {
+                      target.src = fallback;
                     }
                   }}
                   className={`w-20 h-16 rounded-xl object-cover border border-slate-800 shrink-0 hidden sm:block ${
